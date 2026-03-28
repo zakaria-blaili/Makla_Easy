@@ -1,0 +1,55 @@
+{
+  "@@locale": "en",
+  "appTitle": "Makla Easy",
+  "welcome": "Welcome",
+  "categories": "Categories",
+  "availableNow": "Available Now",
+  "yourFavorites": "Your Favorites",
+  "cart": "Cart",
+  "settings": "Settings",
+  "home": "Home",
+  "favs": "Favs",
+  "noFavoritesYet": "No favorites yet ❤️",
+  "yourCartIsEmpty": "Your cart is empty.",
+  "locationUnavailable": "Location unavailable",
+  "unknown": "Unknown",
+  "locationUpdatedTo": "Location updated to {location}",
+  "@locationUpdatedTo": {
+    "placeholders": {
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "addedToCart": "{item} added to cart",
+  "@addedToCart": {
+    "placeholders": {
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  "addToCart": "Add to Cart",
+  "add": "Add",
+  "seeOffers": "See Offers",
+  "offers": "Offers",
+  "noOffersAvailable": "No offers available.",
+  "subtotal": "Subtotal",
+  "delivery": "Delivery",
+  "total": "Total",
+  "addYourPromoCode": "Add your promo code",
+  "cashOnDelivery": "Cash on Delivery",
+  "placeOrder": "Place Order",
+  "myOrders": "My Orders",
+  "search": "Search",
+  "filter": "Filter",
+  "change": "Change",
+  "error": "Error: {error}",
+  "@error": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  }
+}

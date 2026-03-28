@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "551703726583",
+    "project_id": "myapp-dev-a169d",
+    "storage_bucket": "myapp-dev-a169d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551703726583:android:31c8cc56f6af8124fac6f2",
+        "android_client_info": {
+          "package_name": "com.example.makla_easy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAr-fcN2bV43Q0sfQE1ImIFw06kCuUeqs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
